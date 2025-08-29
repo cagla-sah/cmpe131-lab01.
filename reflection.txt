@@ -1,0 +1,7 @@
+Based on this lab, why is using branches a powerful and safe way for a team of software engineers to collaborate on a single project? 
+What problems might itprevent?
+- Using branches in Git is really helpful because it let every person work on their own copy of the project without messing up the main one. 
+A branch is like a safe place where you can try new things. The main branch stays clean and working, while people can test and change stuff on their own branch. 
+When the branch is ready, you can put it back into the main branch so only good code goes in.
+- Branches also stop a lot of problems. If everybody was working on the same code at the same time, people could overwrite each other’s work or make the main project break. 
+With branches, the changes are separate until they are finished, so there’s less chance of big conflicts or broken code.
